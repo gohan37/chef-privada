@@ -1,12 +1,14 @@
-import React, { useState } from "react";
-import Header from "./components/Header";
-import Hero from "./components/Hero";
-import About from "./components/About";
-import Gallery from "./components/Gallery";
-import Blog from "./components/Blog";
-import Contact from "./components/Contact";
-import Footer from "./components/Footer";
+import React, { useState, lazy, Suspense } from "react";
 import Section from "./components/Section";
+
+// Lazy load de las secciones
+const Header = lazy(() => import("./components/Header"));
+const Hero = lazy(() => import("./components/Hero"));
+const About = lazy(() => import("./components/About"));
+const Gallery = lazy(() => import("./components/Gallery"));
+const Blog = lazy(() => import("./components/Blog"));
+const Contact = lazy(() => import("./components/Contact"));
+const Footer = lazy(() => import("./components/Footer"));
 
 function App() {
   const [design, setDesign] = useState("light"); // light | dark
@@ -18,7 +20,7 @@ function App() {
   return (
     <div className={design === "light" ? "bg-white text-gray-900" : "bg-gray-900 text-white"}>
       {/* Botón cambiar diseño al final */}
-      <div className="fixed bottom-4 right-4 z-50">
+      <div className="fixed bottom-24 right-4 z-50">
         <button
           onClick={toggleDesign}
           className="px-4 py-2 rounded-xl bg-blue-600 text-white hover:bg-blue-800 shadow-md"
@@ -27,30 +29,43 @@ function App() {
         </button>
       </div>
 
-      <Header design={design} />
+      <Suspense fallback={<div className="text-center py-20">Cargando Header...</div>}>
+        <Header design={design} />
+      </Suspense>
 
-      {/* Secciones envueltas en Section para efecto scroll */}
-      <Section>
-        <Hero design={design} />
-      </Section>
+      <Suspense fallback={<div className="text-center py-40">Cargando Hero...</div>}>
+        <Section>
+          <Hero design={design} />
+        </Section>
+      </Suspense>
 
-      <Section>
-        <About design={design} />
-      </Section>
+      <Suspense fallback={<div className="text-center py-20">Cargando Sobre mí...</div>}>
+        <Section>
+          <About design={design} />
+        </Section>
+      </Suspense>
 
-      <Section>
-        <Gallery design={design} />
-      </Section>
+      <Suspense fallback={<div className="text-center py-20">Cargando Galería...</div>}>
+        <Section>
+          <Gallery design={design} />
+        </Section>
+      </Suspense>
 
-      <Section>
-        <Blog design={design} />
-      </Section>
+      <Suspense fallback={<div className="text-center py-20">Cargando Blog...</div>}>
+        <Section>
+          <Blog design={design} />
+        </Section>
+      </Suspense>
 
-      <Section>
-        <Contact design={design} />
-      </Section>
+      <Suspense fallback={<div className="text-center py-20">Cargando Contacto...</div>}>
+        <Section>
+          <Contact design={design} />
+        </Section>
+      </Suspense>
 
-      <Footer design={design} />
+      <Suspense fallback={<div className="text-center py-20">Cargando Footer...</div>}>
+        <Footer design={design} />
+      </Suspense>
     </div>
   );
 }

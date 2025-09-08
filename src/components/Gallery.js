@@ -3,17 +3,16 @@ import Slider from "react-slick"; // carrusel
 import "slick-carousel/slick/slick.css"; 
 import "slick-carousel/slick/slick-theme.css";
 
-import plato1 from "../assets/plato1.jpg";
-import plato2 from "../assets/plato2.jpg";
-import plato3 from "../assets/plato3.jpg";
-import plato4 from "../assets/plato4.jpg";
-import plato5 from "../assets/plato5.jpg";
-import plato6 from "../assets/plato6.jpg";
+import plato1 from "../assets/plato1.webp";
+import plato2 from "../assets/plato2.webp";
+import plato3 from "../assets/plato3.webp";
+import plato4 from "../assets/plato4.webp";
+import plato5 from "../assets/plato5.webp";
+import plato6 from "../assets/plato6.webp";
 
-function Gallery({ design }) { // <-- recibimos design desde App.js
+function Gallery({ design }) {
   const images = [plato1, plato2, plato3, plato4, plato5, plato6];
 
-  // Configuración del carrusel
   const settings = {
     dots: true,
     infinite: true,
@@ -36,6 +35,7 @@ function Gallery({ design }) { // <-- recibimos design desde App.js
                 src={img}
                 alt={`Plato ${index + 1}`}
                 className="w-full h-full object-cover transition-transform duration-300 hover:scale-105"
+                loading="lazy"
               />
             </div>
           ))}
@@ -49,6 +49,7 @@ function Gallery({ design }) { // <-- recibimos design desde App.js
                 src={img}
                 alt={`Plato ${index + 1}`}
                 className="w-full h-96 object-cover mx-auto"
+                loading="lazy"
               />
             </div>
           ))}

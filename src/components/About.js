@@ -1,5 +1,5 @@
 import React from "react";
-import sobreMiImg from "../assets/sobremi.jpg";
+import sobreMiImg from "../assets/sobremi.webp";
 
 
 
