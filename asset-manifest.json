@@ -1,0 +1,26 @@
+{
+  "files": {
+    "main.css": "/chef-privada/static/css/main.2b3f74e3.css",
+    "main.js": "/chef-privada/static/js/main.6072533d.js",
+    "static/media/heroliht.jpg": "/chef-privada/static/media/heroliht.1641e559193791cf5c09.jpg",
+    "static/media/sobremi.jpg": "/chef-privada/static/media/sobremi.ece28a93a8c73a336855.jpg",
+    "static/media/herodark.jpg": "/chef-privada/static/media/herodark.ff5b8321bef1bfdd5dfe.jpg",
+    "static/media/plato6.jpg": "/chef-privada/static/media/plato6.ff5b8321bef1bfdd5dfe.jpg",
+    "static/media/plato2.jpg": "/chef-privada/static/media/plato2.cac4920b4b440437f967.jpg",
+    "static/media/plato1.jpg": "/chef-privada/static/media/plato1.2fac593c3d3c65fcb015.jpg",
+    "static/media/plato4.jpg": "/chef-privada/static/media/plato4.c4cb03c6ad3eab81550f.jpg",
+    "static/media/plato3.jpg": "/chef-privada/static/media/plato3.52d459051f08fcd7d23a.jpg",
+    "static/media/plato5.jpg": "/chef-privada/static/media/plato5.a8a4c44b9efc06c60d19.jpg",
+    "static/media/slick.svg": "/chef-privada/static/media/slick.2630a3e3eab21c607e21.svg",
+    "static/media/slick.eot": "/chef-privada/static/media/slick.a4e97f5a2a64f0ab1323.eot",
+    "static/media/slick.ttf": "/chef-privada/static/media/slick.c94f7671dcc99dce43e2.ttf",
+    "static/media/slick.woff": "/chef-privada/static/media/slick.295183786cd8a1389865.woff",
+    "index.html": "/chef-privada/index.html",
+    "main.2b3f74e3.css.map": "/chef-privada/static/css/main.2b3f74e3.css.map",
+    "main.6072533d.js.map": "/chef-privada/static/js/main.6072533d.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.2b3f74e3.css",
+    "static/js/main.6072533d.js"
+  ]
+}
